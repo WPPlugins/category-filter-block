@@ -1,10 +1,10 @@
  === Category Filter Block ===
 Contributors: rudrastyh
-Tags: category filter, post filter, filter, gutenberg
+Tags: category filter, post filter, filter, gutenberg, taxonomy filter
 Requires at least: 6.5
-Tested up to: 6.9.1
-Stable tag: 1.1
-Requires PHP: 7.0
+Tested up to: 7.0
+Stable tag: 1.2
+Requires PHP: 7.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,7 +12,7 @@ Just a simple category filter block with the Interactivity API support.
 
 == Description ==
 
-The category filter block allows you to filter posts displayed with the standard Query Loop block by category, without page refresh. The Interactivity API is fully supported.
+The category filter block allows you to filter posts displayed with the standard Query Loop block by category, without a page refresh. The Interactivity API is fully supported.
 
 = Features =
 
@@ -20,6 +20,11 @@ The category filter block allows you to filter posts displayed with the standard
 ✅ You can display a post count number near each category.
 ✅ Custom **All Categories** text
 ✅ Works without page refresh (AJAX + Interactivity API)
+✅ Sticky positioning
+✅ Block styles customization (Font size, Padding, Margin)
+✅ The block can add parameters to the page URL, for example, ?filter-category=travel
+
+The plugin also has a PRO version, its main difference is that it supports filtering by any custom taxonomy – Tags, Product Categories, Product Tags, Brands, etc. It has a bunch of other features too.
 
 = Pro features =
 
@@ -46,11 +51,22 @@ The category filter block allows you to filter posts displayed with the standard
 3. Log into your WordPress dashboard and go to Plugins
 4. Click "Activate" under the "Category Filter Block" plugin
 
+== Frequently Asked Questions ==
+
+= Is it tested with the latest PHP version? =
+Yes, it is.
+
+= Will it work if the "Reload full page" option is active for my "Query Loop" block? =
+Yes, the plugin supports both AJAX and non-AJAX query loops.
+
 == Screenshots ==
 1. Category Filter block in the Inserter
 2. Category Filter block settings
 
 == Changelog ==
+
+= 1.2 =
+* Fixed: An issue with the link-type filter styles in the Block Editor in WordPress 7.0
 
 = 1.1 =
 * Fixed: Deprecation notices in the browser console (Block API version, __nextHasNoMarginBottom, and __next40pxDefaultSize)

@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "title": "Category Filter",
   "category": "theme",
-  "description": "Displays a category filter.",
+  "description": "Displays a simple AJAX-powered category filter.",
   "keywords": [
     "taxonomy",
     "category",
