@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Category Filter Block
  * Description:       Just a simple category filter block with the Interactivity API support.
- * Version:           1.2
+ * Version:           1.2.1
  * Requires at least: 6.5
  * Requires PHP:      7.3
  * Author:            Misha Rudrastyh
